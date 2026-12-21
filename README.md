@@ -5,7 +5,8 @@ This repository is for collaborating on finishing the frontend side of the softw
 ⚠️ The backend is housed in [this repository](https://github.com/AhmadAlaa1/AssetTrackingSystem/tree/main)
 
 ## Description:
-Simplified asset tracking system which can be used to add or delete company assets and users of the assets, assign the assets to certain users, and show or modify the availability of the assets.
+Simplified asset tracking system which can be used to add or delete company assets and users of the assets, assign the assets to certain users, and show or modify the availability of the assets.<br>
+⚠️ **When ran without the backend, it shows static webpages with example data.**
 
 ## Technical details:
 This project uses: ReactJS + Vite + Chakra + React router + Axios<br>
